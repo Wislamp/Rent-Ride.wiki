@@ -14,7 +14,7 @@ Our goal is to ideate, plan, design, and develop a user-friendly car rental app 
 
 ## Processes
 
--  Our team will meet weekly at Friday 7pm
+-  Our team will meet weekly on Fridays at 7pm
 -  We will meet using Google Meet
 -  The meetings have been added to the calendar
 -  We will communicate regularly using WhatsApp
