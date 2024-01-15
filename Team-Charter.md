@@ -19,7 +19,7 @@ Our goal is to ideate, plan, design, and develop a user-friendly car rental app 
 
 ## Project Information
 
-- Project Proposal: [link]
+- Project Proposal: https://docs.google.com/document/d/1V6NsD3AsHjCChU9HTeyBDWqhJ9T1jUtEFIuBHJH3uCM/edit?usp=sharing
 - Repository: https://github.com/Wislamp/Rent-Ride
 - Planning documents: [links]
 
@@ -49,10 +49,12 @@ Team members will...
 ## Key Dates and Milestones
 
 Key dates, deadlines, and milestones for our project are:
-
-- [Event]:
-- MVP Demo:
-- [Event]:
+- Project ideation and planning: Week 1 
+- Initial app design including wireframing and prototype testing: Week 2
+- Development and testing of  MVP: Week 3-4
+- MVP Demo: Week 5
+- Develop and test other functionalities: Week 6-7
+- Prepare for the final presentation and demo: Week 8
 - Final Demo:
 
 ## Weekly Sprint Report Schedule
