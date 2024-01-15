@@ -21,7 +21,7 @@ Our goal is to ideate, plan, design, and develop a user-friendly car rental app 
 
 - Project Proposal: https://docs.google.com/document/d/1V6NsD3AsHjCChU9HTeyBDWqhJ9T1jUtEFIuBHJH3uCM/edit?usp=sharing
 - Repository: https://github.com/Wislamp/Rent-Ride
-- Planning documents: [links]
+- Planning documents: https://www.figma.com/file/r3fbNCOXOvlW3IQtpbs1an/Untitled?type=design&node-id=0%3A1&mode=design&t=z4ACbX64HNduEUtD-1
 
 ## Processes
 
