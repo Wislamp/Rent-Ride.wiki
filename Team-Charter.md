@@ -2,7 +2,7 @@
 
 ## Goal
 
-Our goal is to ideate, plan, design, and develop a user-friendly car rental app within the next 7 weeks. This app will showcase key features such as a seamless booking process, intuitive navigation and categorization of available cars, and user account management such as account creation and authentication. The emphasis is on creating a functional and well-designed app that demonstrates our team's understanding of app development principles and user interface design, contributing to a successful completion of the project.
+Our goal is to ideate, plan, design, and develop a user-friendly car rental app within the next 7 weeks. This app will showcase key features such as a seamless booking process, intuitive navigation and display of available cars. The emphasis is on creating a functional and well-designed app that demonstrates our team's understanding of app development principles and user interface design, contributing to a successful completion of the project.
 
 ## Project Information
 
