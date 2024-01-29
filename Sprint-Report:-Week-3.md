@@ -1,7 +1,9 @@
 > **Instructions**
 >
 > Write a summary of what your team accomplished this sprint.
->
+> Our team was able to finish the design of the landing page.
+> We were able to finish the Entity Relation Diagram for our Car Rental App.
+> 
 > Steps:
 >
 > 1. Ask your teammates to share what they completed, with links to the artifacts.
