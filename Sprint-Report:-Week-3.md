@@ -8,6 +8,7 @@
  
  
 > https://www.figma.com/file/r3fbNCOXOvlW3IQtpbs1an/Untitled?type=design&node-id=0%3A1&mode=design&t=z4ACbX64HNduEUtD-1
+> https://docs.google.com/document/d/1DmxhfvHDvQ9EnmzYoANQcGAxuat1OG1kjicFT0JMT_U/edit?usp=sharing
  
 > The sprint report is a group submission, but one member of your team will write it each week.
 
@@ -15,26 +16,26 @@
 
 ## What did your team accomplish this week?
 
-Write a one-sentence summary of each task completed. Included a link to the artifact (project task and commit) for each
-task that was completed. You can link to a github commit, a figma file, a google doc, a youtube video, or the most
-relevant url for the task.
+This week, our team accomplished the design of the Rent-Ride's landing page, ensuring a visually appealing user interface. Additionally, we finalized the Entity Relation Diagram (ERD) for the app, establishing a well-structured database foundation.
 
-| Who                | Link(s)                                                                            | Task Description   |
-| -------------------| ---------------------------------------------------------------------------------- | ------------------ |
-|                    |                                                                                    |                    |
-|                    |                                                                                    |                    |
- 
+| Who        | Link(s)                                                                                                  | Task Description   |
+| -----      | ---------------------------------------------------------------------------------------------------------|--------------------| 
+                                                                                                                        | 
+| Our team   | https://docs.google.com/document/d/1DmxhfvHDvQ9EnmzYoANQcGAxuat1OG1kjicFT0JMT_U/edit?usp=sharing         |Detailed Project Requirements|               |
+|        | www.figma.com/file/r3fbNCOXOvlW3IQtpbs1an/Untitled?type=design&node-id=0%3A1&mode=design&t=z4ACbX64HNduEUtD-1|Landing Page|
+
 ## What challenges did your team face?
 
 What challenges did your team face? What are you or your teammates blocked on?
+Power outages and internet disruptions impeded our team project, causing delays and hampering communication. Ensuring robust infrastructure is vital for seamless collaboration and productivity in group endeavors.
 
-* I was blocked on...
 
 ## What is your plan for next week?
+
 Getting the actual landing page ready
-What tasks will your team complete? What features will your team build?
 
-* [Teammate] Task 1...
-* [Teammate] Feature 2...
-
+* Solomon Alan Dei Task 1...Working on backend
+* Wilhelmina Asante Feature 2...Creating Readme.me
+* Wisdom Dzeagu    Task 3...Working on backend
+* Sarpei Courage Binda Task4....Working on front end
 ## Any other notes or observations from this week?
