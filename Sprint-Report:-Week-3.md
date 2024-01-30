@@ -1,7 +1,6 @@
-> **Instructions**
+> **Summary of what our team accomplished this sprint**
 >
-> Write a summary of what your team accomplished this sprint.
-> 
+
 > In this sprint, our team achieved significant milestones in the development of our  Rent Ride project. 
 > First and foremost, we successfully completed the design phase of the landing page, ensuring a visually appealing and user-friendly interface. This achievement is crucial in creating a positive and engaging experience for our users right from the start.
 > 
@@ -14,7 +13,7 @@
 
 **Author: Wilhelmina Asante**
 
-## What did your team accomplish this week?
+## What our team accomplished this week
 
 This week, our team accomplished the design of the Rent-Ride's landing page, ensuring a visually appealing user interface. Additionally, we finalized the Entity Relation Diagram (ERD) for the app, establishing a well-structured database foundation.
 
@@ -24,13 +23,13 @@ This week, our team accomplished the design of the Rent-Ride's landing page, ens
 | The Team | https://bit.ly/48P7cq7 | Entity Relation Diagram (ERD) |
 | Sarpey | https://bit.ly/42lwd9C | Landing Page |
 
-## What challenges did your team face?
+## Challenges our team faced
 
 What challenges did your team face? What are you or your teammates blocked on?
 
 * Power outages and internet disruptions slowed down our team project, causing delays and hindering communication. Having a reliable infrastructure is crucial for smooth teamwork and productivity in group projects.
 
-## What is your plan for next week?
+## What we plan for next week
 
 We plan to get the actual landing page ready
 
