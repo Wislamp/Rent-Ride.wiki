@@ -35,8 +35,8 @@ What challenges did your team face? What are you or your teammates blocked on?
 
 We plan to get the actual landing page ready
 
-* Solomon Alan Dei: Task 1. - Working on the backend
-* Wilhelmina Asante: Feature 2. - Creating Readme.me
-* Wisdom Dzeagu:    Task 3. - Working on backend
-* Sarpey Courage Binda: Task4. - Working on the front end
+* Solomon Alan Dei: Task 1 - Working on the backend
+* Wilhelmina Asante: Feature 2 - Creating Readme.me
+* Wisdom Dzeagu:    Task 3 - Working on backend
+* Sarpey Courage Binda: Task4 - Working on the front end
 ## Any other notes or observations from this week?
