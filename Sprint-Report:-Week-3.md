@@ -24,6 +24,11 @@ This week, our team accomplished the design of the Rent-Ride's landing page, ens
 | Our team   | https://docs.google.com/document/d/1DmxhfvHDvQ9EnmzYoANQcGAxuat1OG1kjicFT0JMT_U/edit?usp=sharing         |Detailed Project Requirements|               |
 |        | www.figma.com/file/r3fbNCOXOvlW3IQtpbs1an/Untitled?type=design&node-id=0%3A1&mode=design&t=z4ACbX64HNduEUtD-1|Landing Page|
 
+| Who | Link(s) | Task Description |
+| ----- | --------- | ------------------ |
+|     | https://bit.ly/48P5CEH |        |                  |
+|     | https://bit.ly/42lwd9C |        |                  |
+
 ## What challenges did your team face?
 
 What challenges did your team face? What are you or your teammates blocked on?
