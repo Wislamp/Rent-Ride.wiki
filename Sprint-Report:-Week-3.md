@@ -17,7 +17,7 @@
 
 ## What did your team accomplish this week?
 
-This week, our team accomplished the design of the Rent-Ride's landing page, ensuring a visually appealing user interface. Additionally, we finalized the Entity Relation Diagram (ERD) for the app, establishing a well-structured database foundation.
+* This week, our team accomplished the design of the Rent-Ride's landing page, ensuring a visually appealing user interface. Additionally, we finalized the Entity Relation Diagram (ERD) for the app, establishing a well-structured database foundation.
 
 | Who | Link(s) | Task Description |
 | ----- | --------- | ------------------ |
