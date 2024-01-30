@@ -7,7 +7,7 @@
 > Additionally, we finalized the Entity Relation Diagram (ERD) for the Ren Ride project. This milestone is pivotal in establishing a well-organized and efficient database structure, contributing to the overall reliability and functionality of our application.
 > Overall, our team's efforts during this sprint have propelled us closer to delivering a seamless and high-quality web-based car rental experience..
  
- 
+> - Entity Relation Diagram (ERD): https://bit.ly/48P7cq7 
 > - Landing Page: https://bit.ly/42lwd9C
 > - Detailed Project Requirements: https://bit.ly/48P5CEH
  
@@ -22,6 +22,7 @@ This week, our team accomplished the design of the Rent-Ride's landing page, ens
 | Who | Link(s) | Task Description |
 | ----- | --------- | ------------------ |
 | The Team | https://bit.ly/48P5CEH | Detailed Project Requirements |
+| The Team | https://bit.ly/48P7cq7 | Entity Relation Diagram (ERD) |
 | Sarpey | https://bit.ly/42lwd9C | Landing Page |
 
 ## What challenges did your team face?
