@@ -18,12 +18,6 @@
 
 This week, our team accomplished the design of the Rent-Ride's landing page, ensuring a visually appealing user interface. Additionally, we finalized the Entity Relation Diagram (ERD) for the app, establishing a well-structured database foundation.
 
-| Who        | Link(s)                                                                                                  | Task Description   |
-| -----      | ---------------------------------------------------------------------------------------------------------|--------------------| 
-                                                                                                                        | 
-| Our team   | https://docs.google.com/document/d/1DmxhfvHDvQ9EnmzYoANQcGAxuat1OG1kjicFT0JMT_U/edit?usp=sharing         |Detailed Project Requirements|               |
-|        | www.figma.com/file/r3fbNCOXOvlW3IQtpbs1an/Untitled?type=design&node-id=0%3A1&mode=design&t=z4ACbX64HNduEUtD-1|Landing Page|
-
 | Who | Link(s) | Task Description |
 | ----- | --------- | ------------------ |
 | The Team | https://bit.ly/48P5CEH | Detailed Project Requirements |
