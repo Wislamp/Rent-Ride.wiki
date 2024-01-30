@@ -26,8 +26,8 @@ This week, our team accomplished the design of the Rent-Ride's landing page, ens
 
 | Who | Link(s) | Task Description |
 | ----- | --------- | ------------------ |
-| The Team | https://bit.ly/48P5CEH |                  |
-|     | https://bit.ly/42lwd9C |                  |
+| The Team | https://bit.ly/48P5CEH | Detailed Project Requirements |
+| Sarpey | https://bit.ly/42lwd9C | Landing Page |
 
 ## What challenges did your team face?
 
