@@ -7,8 +7,8 @@
 > Overall, our team's efforts during this sprint have propelled us closer to delivering a seamless and high-quality web-based car rental experience..
  
  
-> https://www.figma.com/file/r3fbNCOXOvlW3IQtpbs1an/Untitled?type=design&node-id=0%3A1&mode=design&t=z4ACbX64HNduEUtD-1
-> https://docs.google.com/document/d/1DmxhfvHDvQ9EnmzYoANQcGAxuat1OG1kjicFT0JMT_U/edit?usp=sharing
+> https://bit.ly/42lwd9C
+> https://bit.ly/48P5CEH
  
 > The sprint report is a group submission, but one member of your team will write it each week.
 
