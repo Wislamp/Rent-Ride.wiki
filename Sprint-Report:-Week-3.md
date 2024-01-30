@@ -37,4 +37,4 @@ We plan to get the actual landing page ready
 * Wilhelmina Asante: Feature 2 - Creating Readme.me
 * Wisdom Dzeagu:    Task 3 - Working on backend
 * Sarpey Courage Binda: Task4 - Working on the front end
-## Any other notes or observations from this week?
+## Other notes or observations from this week
