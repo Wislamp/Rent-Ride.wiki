@@ -1,6 +1,7 @@
 > **Instructions**
 >
 > Write a summary of what your team accomplished this sprint.
+> 
 > In this sprint, our team achieved significant milestones in the development of our  Rent Ride project. 
 > First and foremost, we successfully completed the design phase of the landing page, ensuring a visually appealing and user-friendly interface. This achievement is crucial in creating a positive and engaging experience for our users right from the start.
 > Additionally, we finalized the Entity Relation Diagram (ERD) for the Ren Ride project. This milestone is pivotal in establishing a well-organized and efficient database structure, contributing to the overall reliability and functionality of our application.
