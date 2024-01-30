@@ -17,7 +17,7 @@
 
 ## What did your team accomplish this week?
 
-* This week, our team accomplished the design of the Rent-Ride's landing page, ensuring a visually appealing user interface. Additionally, we finalized the Entity Relation Diagram (ERD) for the app, establishing a well-structured database foundation.
+This week, our team accomplished the design of the Rent-Ride's landing page, ensuring a visually appealing user interface. Additionally, we finalized the Entity Relation Diagram (ERD) for the app, establishing a well-structured database foundation.
 
 | Who | Link(s) | Task Description |
 | ----- | --------- | ------------------ |
@@ -28,12 +28,12 @@
 ## What challenges did your team face?
 
 What challenges did your team face? What are you or your teammates blocked on?
-Power outages and internet disruptions slowed down our team project, causing delays and hindering communication. Having a reliable infrastructure is crucial for smooth teamwork and productivity in group projects.
 
+* Power outages and internet disruptions slowed down our team project, causing delays and hindering communication. Having a reliable infrastructure is crucial for smooth teamwork and productivity in group projects.
 
 ## What is your plan for next week?
 
-Getting the actual landing page ready
+We plan to get the actual landing page ready
 
 * Solomon Alan Dei: Task 1. - Working on the backend
 * Wilhelmina Asante: Feature 2. - Creating Readme.me
