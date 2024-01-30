@@ -27,15 +27,15 @@ This week, our team accomplished the design of the Rent-Ride's landing page, ens
 ## What challenges did your team face?
 
 What challenges did your team face? What are you or your teammates blocked on?
-Power outages and internet disruptions impeded our team project, causing delays and hampering communication. Ensuring robust infrastructure is vital for seamless collaboration and productivity in group endeavors.
+Power outages and internet disruptions slowed down our team project, causing delays and hindering communication. Having a reliable infrastructure is crucial for smooth teamwork and productivity in group projects.
 
 
 ## What is your plan for next week?
 
 Getting the actual landing page ready
 
-* Solomon Alan Dei Task 1...Working on backend
-* Wilhelmina Asante Feature 2...Creating Readme.me
-* Wisdom Dzeagu    Task 3...Working on backend
-* Sarpei Courage Binda Task4....Working on front end
+* Solomon Alan Dei: Task 1. - Working on the backend
+* Wilhelmina Asante: Feature 2. - Creating Readme.me
+* Wisdom Dzeagu:    Task 3. - Working on backend
+* Sarpey Courage Binda: Task4. - Working on the front end
 ## Any other notes or observations from this week?
