@@ -8,12 +8,12 @@
 > Overall, our team's efforts during this sprint have propelled us closer to delivering a seamless and high-quality web-based car rental experience..
  
  
-- Landing Page: https://bit.ly/42lwd9C
-- Detailed Project Requirements: https://bit.ly/48P5CEH
+> - Landing Page: https://bit.ly/42lwd9C
+> - Detailed Project Requirements: https://bit.ly/48P5CEH
  
 > The sprint report is a group submission, but one member of your team will write it each week.
 
-**Wilhelmina Asante:**
+**Author: Wilhelmina Asante**
 
 ## What did your team accomplish this week?
 
