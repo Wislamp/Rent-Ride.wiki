@@ -7,8 +7,8 @@
 > Overall, our team's efforts during this sprint have propelled us closer to delivering a seamless and high-quality web-based car rental experience..
  
  
-> https://bit.ly/42lwd9C
-> https://bit.ly/48P5CEH
+- https://bit.ly/42lwd9C
+- https://bit.ly/48P5CEH
  
 > The sprint report is a group submission, but one member of your team will write it each week.
 
