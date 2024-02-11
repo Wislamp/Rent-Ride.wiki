@@ -9,7 +9,7 @@
 >
 > The sprint report is a group submission, but one member of your team will write it each week.
 
-**Author:** [_This week's sprint lead_]
+**Author:** [_Solomon Alan-Dei_]
 
 ## What did your team accomplish this week?
 
@@ -17,11 +17,18 @@ Write a one-sentence summary of each task completed. Included a link to the arti
 task that was completed. You can link to a github commit, a figma file, a google doc, a youtube video, or the most
 relevant url for the task.
 
-| Who | Link(s) | Task Description |
-| ----- | --------- | ------------------ |
-|     |         |                  |
-|     |         |                  |
-
+| Who               | Link(s)                 | Task Description                              |
+| ------------------| ------------------------| ----------------------------------------------|
+| Wilhelmina Asante |https://shorturl.at/lmz47|Changed bootstrap files to minified versions.  |
+|                   |https://shorturl.at/pMRT6|Added image links to brand section.            |
+|                   |https://shorturl.at/bdQTW|Replaced dummy text in "why choose us" section.| 
+|                   |https://shorturl.at/aknuS|Replaced all dummy texts.                      | 
+|Solomon Alan-Dei   |https://shorturl.at/vDNVW|initial build and page layout for car details. | | | 
+|                   |https://rb.gy/wbgqma     |refactor db and app init temporarily.          | | | 
+|                   |https://rb.gy/pw9dg8     |fix home page styling - spacing and layout.    | | | 
+||||
+|||
+||||
 ## What challenges did your team face?
 
 What challenges did your team face? What are you or your teammates blocked on?
