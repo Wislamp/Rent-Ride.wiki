@@ -23,9 +23,12 @@ relevant url for the task.
 |                   |https://shorturl.at/pMRT6|Added image links to brand section.            |
 |                   |https://shorturl.at/bdQTW|Replaced dummy text in "why choose us" section.| 
 |                   |https://shorturl.at/aknuS|Replaced all dummy texts.                      | 
-|Solomon Alan-Dei   |https://shorturl.at/vDNVW|initial build and page layout for car details. | 
-|                   |https://rb.gy/wbgqma     |refactor db and app init temporarily.          | 
-|                   |https://rb.gy/pw9dg8     |fix home page styling - spacing and layout.    |  
+|Solomon Alan-Dei   |https://shorturl.at/vDNVW|Initial build and page layout for car details. | 
+|                   |https://rb.gy/wbgqma     |Refactor db and app init temporarily.          | 
+|                   |https://rb.gy/pw9dg8     |Fix home page styling - spacing and layout.    |  
+|Sarpey C. Binda    |https://bit.ly/48P7cq7   |Designed the booking and User Info Page        |
+|Wisdom Dzeagu      |https://bit.ly/48P7cq7   |Assisted in design and UI images               |
+
 
 ## What challenges did your team face?
 
