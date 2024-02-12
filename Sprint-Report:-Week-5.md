@@ -11,7 +11,7 @@
 >
 > The sprint report is a group submission, but one member of your team will write it each week.
 
-**Author:** Solomon Alan-Dei
+**Author:** [_Solomon Alan-Dei_]
 
 ## What did your team accomplish this week?
 
@@ -30,7 +30,7 @@ relevant url for the task.
 |                   |https://rb.gy/pw9dg8     |Fix home page styling - spacing and layout.                                        | 
 |                   |https://rb.gy/1bf9bw     |Fix nagivation links.                                                              |
 |Wisdom Dzeagu And  |https://rb.gy/0q3n3y     |They designed the section for car details and the form for taking user data pages. |
-|Sarpey Binda       |     |                                                                                   |
+|Sarpey Binda       |                         |                                                                                   |
                                                                                                          
 ## What challenges did your team face?        
 Getting the right sizes for the car images.
@@ -43,10 +43,10 @@ What challenges did your team face? What are you or your teammates blocked on?
 
 What tasks will your team complete? What features will your team build?
 
-* Solomon Alan-Dei  The task I’m going to work on:
+* [Solomon Alan-Dei]  The task I’m going to work on:
 Build the user data page and complete the renting process.
-* Solomon Alan-Dei Booking Form
-* Wilhelmina Asante Complete the Readme.md file and modify codes where needed.
-* Sarpey Binda Design the full car listing page where users can search and filter the cars they want.
-* Wisdom Dzeagu Work on getting the images and car details needed to seed the database.
+* [Solomon Alan-Dei] Booking Form
+* [Wilhelmina Asante] Complete the Readme.md file and modify codes where needed.
+* [Sarpey Binda] Design the full car listing page where users can search and filter the cars they want.
+* [Wisdom Dzeagu] Work on getting the images and car details needed to seed the database.
 ## Any other notes or observations from this week?
