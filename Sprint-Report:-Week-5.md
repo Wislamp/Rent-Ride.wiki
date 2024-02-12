@@ -23,12 +23,10 @@ relevant url for the task.
 |                   |https://shorturl.at/pMRT6|Added image links to brand section.            |
 |                   |https://shorturl.at/bdQTW|Replaced dummy text in "why choose us" section.| 
 |                   |https://shorturl.at/aknuS|Replaced all dummy texts.                      | 
-|Solomon Alan-Dei   |https://shorturl.at/vDNVW|initial build and page layout for car details. | | | 
-|                   |https://rb.gy/wbgqma     |refactor db and app init temporarily.          | | | 
-|                   |https://rb.gy/pw9dg8     |fix home page styling - spacing and layout.    | | | 
-||||
-|||
-||||
+|Solomon Alan-Dei   |https://shorturl.at/vDNVW|initial build and page layout for car details. | 
+|                   |https://rb.gy/wbgqma     |refactor db and app init temporarily.          | 
+|                   |https://rb.gy/pw9dg8     |fix home page styling - spacing and layout.    |  
+
 ## What challenges did your team face?
 
 What challenges did your team face? What are you or your teammates blocked on?
