@@ -21,7 +21,7 @@ Write a one-sentence summary of each task completed. Included a link to the arti
 task that was completed. You can link to a github commit, a figma file, a google doc, a youtube video, or the most
 relevant url for the task.
 
-| Who      |         Link(s)                     |                   Task Description                                                      |
+| Who                Link(s)                     |                   Task Description                                                      |
 | -------- | ----------------------------------  | ------------------ --------------------------------------------------------------- -----|                                                          
 |Solomon   | git@github.com:Wislamp/Rent-Ride.git| Added some seed data for the regions table and startup code for database initialization |
 |Wilhelmina| https://www.pexels.com/search/cars  | Organized images of cars seeded in the database.                                        |
