@@ -20,10 +20,12 @@ Write a one-sentence summary of each task completed. Included a link to the arti
 task that was completed. You can link to a github commit, a figma file, a google doc, a youtube video, or the most
 relevant url for the task.
 
-| Who | Link(s) | Task Description |
-| ----- | --------- | ------------------ |
-|     |         |                  |
-|     |         |                  |
+| Who      |         Link(s)                   | Task Description |
+| -------- | ----------------------------------| ------------------ |
+|Solomon   |
+|Wilhelmina|https://www.pexels.com/search/cars |
+|Wisdom    |https://unsplash.com/s/photos/cars |
+
 
 ## What challenges did your team face?
 
