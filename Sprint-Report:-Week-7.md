@@ -40,8 +40,9 @@ We lost a member which slowed us a bit and way of storing the car images for the
 
 What tasks will your team complete? What features will your team build?
 
-> Some page to list the reservations
-> Adding cars
+> Some page to list the reservations.
+> Adding cars.
+> Refactor reservation forms submission codes into appropriate functions.  
 
 
 
