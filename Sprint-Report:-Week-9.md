@@ -1,6 +1,6 @@
 > **Instructions**
 >
-> Write a summary of what your team accomplished this sprint.
+> During this week's sprint, our team achieved several important milestones. We successfully developed the server side of the reservation link, and streamlined our car inventory by reducing the number of vehicles and ensuring we have the right data for the cars we intend to use. Additionally, we implemented an email notification system for clients to receive updates after completing the form.
 >
 > Steps:
 >
@@ -9,30 +9,31 @@
 >
 > The sprint report is a group submission, but one member of your team will write it each week.
 
-**Author:** [_This week's sprint lead_]
+**Author:** [_Wilhelmina Asante_]
 
 ## What did your team accomplish this week?
 
-Write a one-sentence summary of each task completed. Included a link to the artifact (project task and commit) for each
-task that was completed. You can link to a github commit, a figma file, a google doc, a youtube video, or the most
-relevant url for the task.
+- We completed the server side of the reservation since the database to seed the customer's data was not ready previously. 
+- We also reduced the number of cars ensuring we have the right data for the cars we intend to use.
+- We also built an email system where clients can get notified after their reservations has been approved.
 
-| Who | Link(s) | Task Description |
-| ----- | --------- | ------------------ |
-|     |         |                  |
-|     |         |                  |
+| Who              | Link(s)                 | Task Description                       |
+| -----------------| ----------------------- | ---------------------------------------|
+|Solomon Alan-Dei  |https://rb.gy/0i7ids     |add email functionality using sendgrid  |
+|                  |                         |                                        |
+|Wisdom Dzeagu     |https://rb.gy/8xriwl     |Add customer reservation form design    |
+|                  |                         |                                        |
+|Wilhelmina Asante |kiborentride@gmail.com   |Created and configured an email for use.|
 
 ## What challenges did your team face?
 
 What challenges did your team face? What are you or your teammates blocked on?
 
-* I was blocked on...
+* N/A
 
 ## What is your plan for next week?
-
-What tasks will your team complete? What features will your team build?
-
-* [Teammate] Task 1...
-* [Teammate] Feature 2...
+> What tasks will your team complete? What features will your team build?
+ We will add the todos and meet our instructor again in the early days of the week before the final demo day.
 
 ## Any other notes or observations from this week?
+N/A
